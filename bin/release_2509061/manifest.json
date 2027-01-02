@@ -6,21 +6,41 @@
     {
       "chipFamily": "ESP32",
       "parts": [
-        { "path": "esp32_2509061_merged.bin", "offset": 0 }
-      ]
-    },
-    {
-      "chipFamily": "ESP32-C3",
-      "parts": [
-        { "path": "esp32_c3_2509061_merged.bin", "offset": 0 }
+        {
+          "path": "esp32_2509061_boot.bin",
+          "offset": 0
+        },
+        {
+          "path": "esp32_2509061_app.bin",
+          "offset": 57344
+        }
       ]
     },
     {
       "chipFamily": "ESP32-S3",
       "parts": [
-        { "path": "esp32_s3_2509061_merged.bin", "offset": 0 }
+        {
+          "path": "esp32_s3_2509061_boot.bin",
+          "offset": 0
+        },
+        {
+          "path": "esp32_s3_2509061_app.bin",
+          "offset": 57344
+        }
+      ]
+    },
+    {
+      "chipFamily": "ESP32-C3",
+      "parts": [
+        {
+          "path": "esp32_c3_2509061_boot.bin",
+          "offset": 0
+        },
+        {
+          "path": "esp32_c3_2509061_app.bin",
+          "offset": 57344
+        }
       ]
     }
   ]
 }
-

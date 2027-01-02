@@ -2,5 +2,45 @@
   "name": "tinyGS",
   "version": "2612304",
   "new_install_prompt_erase": true,
-  "builds": [{"chipFamily":"ESP32","parts":[{"path":"esp32_2612304_merged.bin","offset":0}]},{"chipFamily":"ESP32-S3","parts":[{"path":"esp32_s3_2612304_merged.bin","offset":0}]},{"chipFamily":"ESP32-C3","parts":[{"path":"esp32_c3_2612304_merged.bin","offset":0}]}]
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "esp32_2612304_boot.bin",
+          "offset": 0
+        },
+        {
+          "path": "esp32_2612304_app.bin",
+          "offset": 57344
+        }
+      ]
+    },
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "esp32_s3_2612304_boot.bin",
+          "offset": 0
+        },
+        {
+          "path": "esp32_s3_2612304_app.bin",
+          "offset": 57344
+        }
+      ]
+    },
+    {
+      "chipFamily": "ESP32-C3",
+      "parts": [
+        {
+          "path": "esp32_c3_2612304_boot.bin",
+          "offset": 0
+        },
+        {
+          "path": "esp32_c3_2612304_app.bin",
+          "offset": 57344
+        }
+      ]
+    }
+  ]
 }

@@ -55,13 +55,13 @@ TinyGS is an open-source ground station network for LoRaWAN/IoT devices, and thi
   - `install-button.js`: UI component for the install action.
   - `rom-*.js`: Handles ROM detection and bootloader integration.
 - **bin/**: Firmware release directories:
-  - Each release (e.g., `release_2509061`) contains `manifest.json` with metadata and `.bin` files for each chip variant (e.g., `esp32_2509061_merged.bin`).
+  - Each release (e.g., `release_2509061`) contains `manifest.json` with metadata and `.bin` files for each chip variant (e.g., `esp32_2509061_boot.bin` and `esp32_2509061_app.bin`). The two files leave out the `nvs` partition, so an update keeps the settings of the station.
 
 ### Custom Firmware
 
 To add a new release:
 
-1. Place your merged `.bin` files and `manifest.json` in a new subdirectory under `bin/` (e.g., `bin/release_newversion/`).
+1. Place your `.bin` files and `manifest.json` in a new subdirectory under `bin/` (e.g., `bin/release_newversion/`).
 2. Update `script.js` or the manifest loader to include the new release.
 3. Commit and deploy.
 
